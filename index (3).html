@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CodeCraft - Learn Tailwind CSS</title>
+<link href="./output.css" rel="stylesheet" />
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 flex items-center justify-between px-8 md:px-16 py-4 bg-white border-b border-gray-100 z-10">
+    <div class="text-2xl font-bold text-blue-600">CodeCraft</div>
+    <div class="hidden md:flex items-center gap-10 text-gray-700 font-medium">
+      <a href="#" class="hover:text-blue-600 transition-colors">Home</a>
+      <a href="#" class="hover:text-blue-600 transition-colors">About</a>
+      <a href="#" class="hover:text-blue-600 transition-colors">Services</a>
+      <a href="#" class="hover:text-blue-600 transition-colors">Contact</a>
+    </div>
+    <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-5 py-2 rounded-lg transition-colors">Login</button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-gray-100 px-8 md:px-16 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight text-gray-900">
+          Learn <span class="text-blue-600">Tailwind CSS</span> by Building Beautiful Websites.
+        </h1>
+        <p class="mt-6 text-gray-500 text-lg">
+          Build responsive and modern websites without writing traditional CSS. Learn faster with utility classes.
+        </p>
+        <div class="mt-8 flex gap-4">
+          <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-lg transition-colors">Get Started</button>
+          <button class="border border-blue-600 text-blue-600 hover:bg-blue-100 font-medium px-6 py-3 rounded-lg transition-colors">Learn More</button>
+        </div>
+      </div>
+      <div>
+        <img src="./image.jpg"
+             alt="Laptop showing code editor on a desk with a plant and mug"
+             class="rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 w-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Learn Tailwind -->
+  <section class="px-8 md:px-16 py-20">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Why Learn Tailwind?</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-gray-100 rounded-2xl p-8 hover:-translate-y-3 transition-all duration-300 hover:shadow-xl">
+          <div class="text-3xl mb-4">⚡</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Faster Development</h3>
+          <p class="text-gray-500">Build websites quickly using utility-first classes.</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-2xl p-8 hover:-translate-y-3 transition-all duration-300 hover:shadow-xl">
+          <div class="text-3xl mb-4">📱</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Responsive</h3>
+          <p class="text-gray-500">Easily create layouts for mobile, tablet and desktop.</p>
+        </div>
+
+        <div class="bg-gray-100 rounded-2xl p-8 hover:-translate-y-3 transition-all duration-300 hover:shadow-xl">
+          <div class="text-3xl mb-4">🎨</div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Beautiful UI</h3>
+          <p class="text-gray-500">Design modern websites with very little custom CSS.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-blue-600 text-white px-8 py-16 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-3">Ready to Build Amazing Websites?</h2>
+    <p class="text-blue-100 mb-8">Start your Tailwind CSS journey today.</p>
+    <button class="bg-white text-blue-600 font-semibold px-8 py-3 rounded-lg hover:bg-gray-200 transition-colors">Join Now</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-center text-gray-300 px-8 py-12">
+    <div class="text-xl font-bold text-white mb-2">CodeCraft</div>
+    <p class="text-gray-400 mb-6">Build. Learn. Create.</p>
+    <p class="text-gray-500 text-sm">© 2026 CodeCraft. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
